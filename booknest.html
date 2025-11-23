@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookNest - 书籍展示页</title>
+    <style>
+        /* 基础样式优化，贴合书籍项目 */
+        body {font-family: sans-serif; max-width: 800px; margin: 0 auto; padding: 20px;}
+        .book-card {border: 1px solid #eee; border-radius: 8px; padding: 15px; margin: 10px 0;}
+        .book-title {color: #2563eb; margin: 0 0 8px;}
+        .book-author {color: #6b7280; font-size: 0.9em;}
+    </style>
+</head>
+<body>
+    <h1>BookNest 书籍推荐</h1>
+    <p>这是BookNest项目的基础展示页面，可直接扩展对接Supabase数据。</p>
+    
+    /* 书籍卡片组件（项目核心元素） */
+    <div class="book-card">
+        <h2 class="book-title">三体</h2>
+        <p class="book-author">作者：刘慈欣</p>
+        <p>地球文明向宇宙发出神秘信号，引发三体世界的入侵危机，人类文明面临生死考验。</p>
+        <span style="background: #dbeafe; padding: 3px 8px; border-radius: 4px; font-size: 0.8em;">科幻</span>
+        <span style="background: #dbeafe; padding: 3px 8px; border-radius: 4px; font-size: 0.8em; margin-left: 5px;">小说</span>
+    </div>
+    
+    <div class="book-card">
+        <h2 class="book-title">人类简史</h2>
+        <p class="book-author">作者：尤瓦尔·赫拉利</p>
+        <p>从认知革命到科学革命，追溯人类如何从普通灵长类动物进化为地球主宰的历程。</p>
+        <span style="background: #dbeafe; padding: 3px 8px; border-radius: 4px; font-size: 0.8em;">历史</span>
+        <span style="background: #dbeafe; padding: 3px 8px; border-radius: 4px; font-size: 0.8em; margin-left: 5px;">科普</span>
+    </div>
+    
+    <p>可通过JavaScript对接Supabase API，实现书籍数据的动态加载与展示。</p>
+</body>
+</html>
